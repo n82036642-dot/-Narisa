@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>หน้าเว็บของฉัน</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f3f4f6;
+      color: #111827;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .box {
+      max-width: 520px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.75rem;
+      color: #1d4ed8;
+    }
+    p {
+      margin: 0 0 20px;
+      line-height: 1.6;
+      color: #4b5563;
+    }
+    button {
+      background: #1d4ed8;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>สวัสดีครับ ยินดีต้อนรับสู่เว็บไซต์ของฉัน</h1>
+    <p>ไฟล์ <code>index.html</code> นี้พร้อมนำไปอัปโหลดขึ้น GitHub Pages แล้วครับ</p>
+    <button id="btn" type="button">ทดสอบปุ่ม</button>
+  </div>
+  <script>
+    document.getElementById("btn").addEventListener("click", function () {
+      alert("JavaScript ทำงานปกติครับ!");
+    });
+  </script>
+</body>
+</html>
