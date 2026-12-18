@@ -1,65 +1,220 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>หน้าเว็บของฉัน</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #f3f4f6;
-      color: #111827;
-      display: flex;
-      min-height: 100vh;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .box {
-      max-width: 520px;
-      width: 100%;
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 36px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-      text-align: center;
-    }
-    h1 {
-      margin: 0 0 12px;
-      font-size: 1.75rem;
-      color: #1d4ed8;
-    }
-    p {
-      margin: 0 0 20px;
-      line-height: 1.6;
-      color: #4b5563;
-    }
-    button {
-      background: #1d4ed8;
-      color: #ffffff;
-      border: none;
-      border-radius: 10px;
-      padding: 12px 20px;
-      font-size: 1rem;
-      cursor: pointer;
-    }
-    button:hover {
-      background: #1e40af;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | นาเดียร์</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Tahoma", sans-serif;
+  background: #f3f8ff;
+  color: #454568;
+  line-height: 1.8;
+}
+header {
+  background: #dceeff;
+  padding: 18px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 3px 10px #b9c9e955;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+nav a {
+  text-decoration: none;
+  color: #6755a6;
+  font-weight: bold;
+}
+nav a:hover { color: #f0ad35; }
+section {
+  padding: 75px 20px;
+  text-align: center;
+  scroll-margin-top: 65px;
+}
+.hero {
+  background: linear-gradient(135deg,#d8edff,#f0e2ff,#fff2bd);
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero h1 {
+  font-size: 48px;
+  color: #7055aa;
+}
+.hero p {
+  font-size: 20px;
+  margin: 12px;
+}
+.tag {
+  background: #fff;
+  padding: 8px 22px;
+  border-radius: 30px;
+  color: #8264bb;
+  display: inline-block;
+  margin-top: 15px;
+}
+.container {
+  max-width: 950px;
+  margin: auto;
+}
+h2 {
+  color: #765bb3;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 5px 18px #bbc9df55;
+}
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+.skill {
+  background: #e6edff;
+  border-radius: 18px;
+  padding: 25px 10px;
+  font-size: 19px;
+}
+.skill:nth-child(2) { background: #fff2c9; }
+.skill:nth-child(3) { background: #efe3ff; }
+.emoji { font-size: 38px; display: block; }
+.work {
+  background: #fff2c9;
+  border-radius: 20px;
+  padding: 35px;
+}
+.goal {
+  background: linear-gradient(120deg,#e2edff,#f0e1ff);
+  border-radius: 20px;
+  padding: 35px;
+}
+footer {
+  background: #dceaff;
+  padding: 25px;
+  text-align: center;
+  color: #7055aa;
+}
+@media(max-width:600px) {
+  .hero h1 { font-size: 36px; }
+  nav { gap: 12px; }
+  nav a { font-size: 14px; }
+  .skills { grid-template-columns: 1fr; }
+  section { padding: 55px 16px; }
+}
+</style>
 </head>
 <body>
-  <div class="box">
-    <h1>สวัสดีครับ ยินดีต้อนรับสู่เว็บไซต์ของฉัน</h1>
-    <p>ไฟล์ <code>index.html</code> นี้พร้อมนำไปอัปโหลดขึ้น GitHub Pages แล้วครับ</p>
-    <button id="btn" type="button">ทดสอบปุ่ม</button>
+
+<header>
+<nav>
+  <a href="#home">หน้าแรก</a>
+  <a href="#about">แนะนำตัว</a>
+  <a href="#skills">ทักษะ</a>
+  <a href="#works">ผลงาน</a>
+  <a href="#goal">เป้าหมาย</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+  <div style="font-size:65px">🌷 🦋</div>
+  <h1>PORTFOLIO</h1>
+  <p>แฟ้มสะสมผลงานของ</p>
+  <h1>นาเดียร์</h1>
+  <span class="tag">นักเรียนชั้นมัธยมศึกษาปีที่ 2</span>
+  <p>✨ ยินดีต้อนรับสู่โลกของฉัน ✨</p>
+</section>
+
+<section id="about">
+  <div class="container">
+    <h2>💗 แนะนำตัว</h2>
+    <div class="card">
+      <div style="font-size:55px">🐧</div>
+      <h3>สวัสดีค่ะ ฉันชื่อนาเดียร์</h3>
+      <p>ฉันเป็นนักเรียนชั้นมัธยมศึกษาปีที่ 2</p>
+      <p>ฉันชอบเพนกวิน 🐧</p>
+    </div>
   </div>
-  <script>
-    document.getElementById("btn").addEventListener("click", function () {
-      alert("JavaScript ทำงานปกติครับ!");
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2>🌟 ทักษะและความสามารถ</h2>
+    <div class="skills">
+      <div class="skill">
+        <span class="emoji">🎤</span>
+        <b>ร้องเพลง</b>
+      </div>
+      <div class="skill">
+        <span class="emoji">🎨</span>
+        <b>วาดรูป</b>
+      </div>
+      <div class="skill">
+        <span class="emoji">🎮</span>
+        <b>เล่นเกม</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="container">
+    <h2>🏆 ผลงานของฉัน</h2>
+    <div class="work">
+      <div style="font-size:55px">🇹🇭 🥈</div>
+      <h3>การแข่งขันทำการ์ดวันภาษาไทย</h3>
+      <p>ได้รับรางวัลรองชนะเลิศอันดับที่ 2</p>
+      <p>เป็นอีกหนึ่งผลงานที่ฉันภาคภูมิใจ 💛</p>
+    </div>
+  </div>
+</section>
+
+<section id="goal">
+  <div class="container">
+    <h2>💜 เป้าหมายในอนาคต</h2>
+    <div class="goal">
+      <div style="font-size:60px">🧁 🍰</div>
+      <h3>ความฝันของฉัน</h3>
+      <p>ฉันมีความฝันอยากเป็นเจ้าของร้านขนม</p>
+      <p>อยากมีร้านขนมที่น่ารักและมีขนมอร่อย ๆ</p>
+      <p>ฉันจะตั้งใจเรียนและพัฒนาตัวเองเพื่อไปให้ถึงฝัน ✨</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>💙 PORTFOLIO | นาเดียร์ 💛</p>
+  <p>ขอบคุณที่เข้ามาเยี่ยมชมค่ะ</p>
+</footer>
+
+<script>
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', function() {
+    document.querySelectorAll('nav a').forEach(a => {
+      a.style.color = '#6755a6';
     });
-  </script>
+    this.style.color = '#e5a52d';
+  });
+});
+</script>
+
 </body>
 </html>
+
